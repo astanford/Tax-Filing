@@ -5,7 +5,7 @@ Generic and PII-free by design (CLAUDE.md Rule 4). Figures, names and IDs stay i
 ## What worked
 - **Per-entity workpapers first, software second.** Building the return by form and by property in Python, then entering it in TurboTax and comparing line by line, exposed three software errors that a "looks complete" review screen did not.
 - **Python for every number, and a check after each unit entered.** Per-property nets matched the workpaper within whole-dollar rounding.
-- **Written decision log** (`analysis/landon-source-review.md`): every judgment call dated, so later sessions did not re-litigate.
+- **Written decision log** (`analysis/<client>-source-review.md`): every judgment call dated, so later sessions did not re-litigate.
 - **Independent review of the extraction and the audit scripts** caught real script bugs before use.
 
 ## What went wrong, and the fix
