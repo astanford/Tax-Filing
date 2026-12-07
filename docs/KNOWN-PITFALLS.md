@@ -168,3 +168,16 @@ reference file.
   Schedule 1.
 - **Citation:** *(Source: georgia-500-guide.md, Key Structural
   Facts; rental-depreciation.md, Georgia Notes)*
+
+## Pitfall 15: Software-Imported Prior-Year Carryovers Can Be Wrong
+
+- **Mistake:** Trusting carryover screens (QBI loss, passive loss, depreciation, NOL, capital loss) that a tax program imported from an old or different prior-year file.
+- **How to verify:** Compare each to the filed prior-year forms (Form 8995 line 16, Form 8582, Form 4562, Schedule D carryover worksheet). Clear anything that does not match.
+- **Citation:** *(Source: prior-year return, filed; no curated rule. I cannot verify a rule here, this is a data-integrity check.)*
+
+## Pitfall 16: Totals Are Misleading Until Payments Are Entered
+
+- **Mistake:** Reading a balance due before estimated and extension payments are entered.
+- **How to verify:** Compare 1040 line 26 to the IRS account transcript payments before interpreting any refund or amount due. `cross_check.py` check `estimated_payments_match` does this.
+- **Citation:** *(Source: 1040-line-by-line.md)*
+
