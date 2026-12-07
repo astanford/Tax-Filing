@@ -211,13 +211,11 @@ If you implemented [list of recommended strategies]:
 
 ## Mandatory Rules
 
-1. **Never** attempt to reconstruct redacted SSNs or other PII
-2. **All calculations** run through `what_if.py` — never do arithmetic in natural language
-3. Every tax rule **must cite** a file in `reference/curated/` — format: *(Source: filename.md, section)*
-4. If a rule cannot be verified from curated references: "I cannot verify this from provided IRS materials — check IRS.gov"
-5. Any saved forms must leave SSN, bank routing, account number, and signature fields **blank**
-6. No personal information stored in skill files
-7. **Retirement and HSA limits** ($23,500 for 401k, $7,000 for IRA, $8,550 for HSA) are sourced from `retirement-hsa-limits.md`. Every mention must include: "verify against IRS.gov" *(Source: retirement-hsa-limits.md, Verification note)*
+> Rules (citation, unverifiable disclaimer, Python-only math, no PII, blank SSN/bank/signature fields): see `AGENTS.md` "Rules (canonical)".
+
+- **Never reconstruct redacted SSNs or other PII, and leave SSN, bank and signature fields blank in anything saved.**
+- All scenario calculations run through `what_if.py`.
+- **Retirement and HSA limits** ($23,500 for 401k, $7,000 for IRA, $8,550 for HSA) are sourced from `retirement-hsa-limits.md`. Every mention must include: "verify against IRS.gov" *(Source: retirement-hsa-limits.md, Verification note)*
 
 ## Script Reference
 

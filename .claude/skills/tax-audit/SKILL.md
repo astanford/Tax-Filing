@@ -103,7 +103,7 @@ Parse the JSON output. Check `document_coverage` for unmapped documents, `requir
 Read `docs/KNOWN-PITFALLS.md` and walk through each of the 14 pitfalls against the user's values:
 
 1. **AGI includes ALL income** — Verify AGI accounts for wages + interest + dividends + capital gains + Schedule C, not just W-2 wages. *(Source: 1040-line-by-line.md, Income Section)*
-2. **Math verified through Python** — Confirm all computed values came from script output, not manual arithmetic. *(Source: CLAUDE.md, Rules)*
+2. **Math verified through Python** — Confirm all computed values came from script output, not manual arithmetic. *(Source: AGENTS.md, Rules)*
 3. **State rules differ from federal** — Confirm the GA deduction type matches the federal return (itemize both or standard both), and that GA itemized (Line 12c) = federal Schedule A minus other states' income taxes — Georgia income tax is NOT backed out. *(Source: georgia-500-guide.md, Deduction Section)*
 4. **Cross-form references match** — Verify 1040 Line 7 matches Schedule D Line 21, 1040 Line 8 matches Schedule 1 Line 10, etc. *(Source: 1040-line-by-line.md, Income Section)*
 5. **W-2 Box 5 >= Box 1** — For each W-2 in CSV, confirm Medicare wages >= regular wages. *(Source: additional-medicare-tax.md, Form 8959 Line-by-Line)*
@@ -284,12 +284,9 @@ A list of form names the user has completed. Common values:
 
 ## Mandatory Rules
 
-1. **Never** attempt to reconstruct redacted SSNs or other PII
-2. **All calculations** run through Python scripts — never do arithmetic in natural language
-3. Every tax rule **must cite** a file in `reference/curated/` — format: *(Source: filename.md, section)*
-4. If a rule cannot be verified from curated references: "I cannot verify this from provided IRS materials — check IRS.gov"
-5. Any saved forms must leave SSN, bank routing, account number, and signature fields **blank**
-6. No personal information stored in skill files
+> Rules (citation, unverifiable disclaimer, Python-only math, no PII, blank SSN/bank/signature fields): see `AGENTS.md` "Rules (canonical)".
+
+- **Never reconstruct redacted SSNs or other PII, and leave SSN, bank and signature fields blank in anything saved.**
 
 ## Script Reference
 

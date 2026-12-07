@@ -57,10 +57,11 @@ Run `/tax-audit` for the three-way cross-check (source CSV ↔ manifest ↔
 filled PDFs) before anything goes to the accountant.
 
 ## Mandatory Rules
-> Full definitions in CLAUDE.md. Citations (Rule 1); unverifiable →
-> disclaim (Rule 2); Python-only math (Rule 3); no PII in skill files
-> (Rule 4); **forms in output/ leave SSN, bank, and signature fields BLANK
-> (Rule 5)** — output/ and analysis/ are gitignored.
+
+> Rules (citation, unverifiable disclaimer, Python-only math, no PII, blank SSN/bank/signature fields): see `AGENTS.md` "Rules (canonical)".
+
+- **Never reconstruct redacted SSNs or other PII, and leave SSN, bank and signature fields blank in anything saved.**
+- `output/` and `analysis/` are gitignored; never commit them.
 
 ## Related Skills
 - `/tax-interview` (before): converges the inputs

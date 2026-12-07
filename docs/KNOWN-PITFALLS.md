@@ -24,7 +24,7 @@ reference file.
   of running values through the calculation scripts.
 - **How to verify:** Every computed value on the return should have a
   corresponding script output. Use `cross_check.py` for verification.
-- **Citation:** *(Source: CLAUDE.md, Rules)*
+- **Citation:** *(Source: AGENTS.md, Rules)*
 
 ## Pitfall 3: State Rules Differ From Federal
 

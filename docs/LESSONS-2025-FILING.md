@@ -1,6 +1,6 @@
 # Lessons learned: first full filing run (tax year 2025)
 
-Generic and PII-free by design (CLAUDE.md Rule 4). Figures, names and IDs stay in gitignored `analysis/` and `my-tax-docs/`.
+Generic and PII-free by design (AGENTS.md Rule 4). Figures, names and IDs stay in gitignored `analysis/` and `my-tax-docs/`.
 
 ## What worked
 - **Per-entity workpapers first, software second.** Building the return by form and by property in Python, then entering it in TurboTax and comparing line by line, exposed three software errors that a "looks complete" review screen did not.
