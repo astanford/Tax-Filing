@@ -67,10 +67,11 @@ flagged accountant note.
   `/tax-audit` for the cross-check and `/tax-return` for form output.
 
 ## Mandatory Rules
-> Full definitions in CLAUDE.md. Citations (Rule 1), unverifiable
-> disclaimer (Rule 2), Python-only math (Rule 3), no PII in skill files
-> (Rule 4), SSN/bank/signature fields stay blank (Rule 5).
-> `analysis/` is gitignored — never commit it.
+
+> Rules (citation, unverifiable disclaimer, Python-only math, no PII, blank SSN/bank/signature fields): see `AGENTS.md` "Rules (canonical)".
+
+- **Never reconstruct redacted SSNs or other PII, and leave SSN, bank and signature fields blank in anything saved.**
+- `analysis/` is gitignored; never commit it.
 
 ## Related Skills
 - `/tax-prep` (before): extracts the CSV this skill builds from

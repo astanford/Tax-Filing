@@ -125,14 +125,10 @@ The script checks for common issues: zero withholding, Medicare wages below regu
 
 ## Mandatory Rules
 
-> Full rule definitions are in CLAUDE.md. Skill-specific subset below.
+> Rules (citation, unverifiable disclaimer, Python-only math, no PII, blank SSN/bank/signature fields): see `AGENTS.md` "Rules (canonical)".
 
-1. **SSN PROTECTION** — Never attempt to reconstruct redacted SSNs from tax documents. If a document contains visible SSNs, do not include them in the CSV.
-2. **PYTHON-ONLY MATH** — All calculations run through scripts in `scripts/`. Never perform arithmetic in natural language.
-3. **CITATION REQUIRED** — Every tax rule must cite a file in `reference/curated/`. Format: *(Source: filename.md, section)*. If a curated reference file does not exist yet, say: "I cannot verify this from provided IRS materials — check IRS.gov before relying on this."
-4. **UNVERIFIED RULES** — If a rule cannot be verified from reference files, say: "I cannot verify this from provided IRS materials — check IRS.gov before relying on this."
-5. **BLANK SENSITIVE FIELDS** — Forms saved to `output/` must leave SSN, bank routing, account number, and signature fields BLANK.
-6. **NO PII IN CSV** — The CSV must not contain SSNs, account numbers, routing numbers, or other personally identifiable information. If a box contains such data, replace the value with `[REDACTED]` and note it in the description.
+- **Never reconstruct redacted SSNs or other PII, and leave SSN, bank and signature fields blank in anything saved.**
+- **No PII in the CSV.** If a box contains an SSN, account or routing number, replace the value with `[REDACTED]` and note it in the description.
 
 ## Script Invocation
 

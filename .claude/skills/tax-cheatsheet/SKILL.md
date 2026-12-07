@@ -277,14 +277,9 @@ Not all lines will have data available. Handle gracefully:
 
 ## Mandatory Rules
 
-> Full rule definitions are in CLAUDE.md. Skill-specific subset below.
+> Rules (citation, unverifiable disclaimer, Python-only math, no PII, blank SSN/bank/signature fields): see `AGENTS.md` "Rules (canonical)".
 
-1. **SSN PROTECTION** — Never attempt to reconstruct redacted SSNs from tax documents. If a document contains visible SSNs, do not include them in output.
-2. **PYTHON-ONLY MATH** — All calculations run through scripts in `scripts/`. Never perform arithmetic in natural language. Use the scripts for any addition, subtraction, multiplication, division, or comparison of dollar values.
-3. **CITATION REQUIRED** — Every tax rule must cite a file in `reference/curated/`. Format: *(Source: filename.md, section)*. If a curated reference file does not exist for a particular rule, say: "I cannot verify this from provided IRS materials — check IRS.gov before relying on this."
-4. **UNVERIFIED RULES** — If a rule cannot be verified from reference files, say: "I cannot verify this from provided IRS materials — check IRS.gov before relying on this."
-5. **BLANK SENSITIVE FIELDS** — Forms saved to `output/` must leave SSN, bank routing, account number, and signature fields BLANK.
-6. **NO PII IN SKILL FILES** — No personal information in the SKILL.md or scripts.
+- **Never reconstruct redacted SSNs or other PII, and leave SSN, bank and signature fields blank in anything saved.**
 
 ## Script Invocation
 

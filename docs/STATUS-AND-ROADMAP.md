@@ -102,7 +102,7 @@ QBI threshold) goes to the accountant. Still out of scope: foreign income
 
 ## Next Steps
 
-**To file the 2025 return:**
+**To prepare a return for human review and filing:**
 1. Drop documents in `my-tax-docs/` and prior-year returns in
    `my-tax-docs/prior-years/`; run `/tax-prep`
 2. Gather per-property data — checklist in `docs/SCHEDULE-E-PLAN.md` §5

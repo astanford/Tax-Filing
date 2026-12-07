@@ -19,7 +19,7 @@ Place your scanned or PDF tax documents here. The `/tax-prep` skill reads from t
 | 1098-E (student loan) | `1098-e-student-loan-2025.pdf` |
 | 1095-C (health insurance) | `1095-c-employer-2025.pdf` |
 | Charitable receipts | `donation-receipt-charity-2025.pdf` |
-| Rental property records | `llcb-annual-statement-2025.pdf` |
+| Rental property records | `rental-llc-annual-statement-2025.pdf` |
 | Prior-year returns (full, with PII) | `prior-years/2024-tax-return.pdf`, `prior-years/2023-tax-return.pdf` |
 
 **Tips:**
@@ -66,3 +66,4 @@ These raw sources are used to create the curated reference files in `reference/c
 - Skills are designed to never store SSNs, account numbers, or routing numbers
 - Generated forms leave SSN, bank, and signature fields blank — you fill those in by hand
 - If you fork this repo, verify your `.gitignore` is intact before pushing
+- Tax software forms views display tax IDs on screen: do not print or screenshot them. Read figures from summary screens or from your own Python output.

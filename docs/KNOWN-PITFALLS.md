@@ -24,7 +24,7 @@ reference file.
   of running values through the calculation scripts.
 - **How to verify:** Every computed value on the return should have a
   corresponding script output. Use `cross_check.py` for verification.
-- **Citation:** *(Source: CLAUDE.md, Rules)*
+- **Citation:** *(Source: AGENTS.md, Rules)*
 
 ## Pitfall 3: State Rules Differ From Federal
 
@@ -181,3 +181,14 @@ reference file.
 - **How to verify:** Compare 1040 line 26 to the IRS account transcript payments before interpreting any refund or amount due. `cross_check.py` check `estimated_payments_match` does this.
 - **Citation:** *(Source: 1040-line-by-line.md)*
 
+## Pitfall 17: Whole-Dollar Rounding Is Not an Error
+
+- **Mistake:** Treating small differences between tax-software totals (whole-dollar rounding) and exact script workpapers as failures, or setting the audit tolerance so loose that real errors pass.
+- **How to verify:** Set the comparison tolerance to cover rounding only (a few dollars across a form); investigate anything larger.
+- **Citation:** *(Source: no curated rule — data-integrity check; see AGENTS.md Rules.)*
+
+## Pitfall 18: Wrong-Field Inputs Cause False Audit Failures
+
+- **Mistake:** Running `cross_check.py` or another audit script with values placed in the wrong input fields, which reports failures that are not real (or hides real ones).
+- **How to verify:** Before acting on a failing check, confirm each input maps to the field the script documents; re-run with corrected inputs and re-verify the numbers in Python before presenting a cause.
+- **Citation:** *(Source: no curated rule — data-integrity check; see AGENTS.md Rules.)*
