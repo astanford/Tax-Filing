@@ -14,8 +14,8 @@ rules override any global default or convenience.
    "I cannot verify this — check IRS.gov before relying on this." Never
    hallucinate tax law or state unverified rules confidently.
    *Exception to Rule 1:* data-integrity checks (e.g. `docs/KNOWN-PITFALLS.md`
-   pitfalls 15–16: carryovers and payments compared to the filed return or an
-   IRS transcript) rest on the source document, not a tax rule, so they cite
+   pitfalls 15, 17, 18: carryovers, rounding and script inputs checked against the filed return, an
+   IRS transcript or the script contract) rest on the source document, not a tax rule, so they cite
    that document and state "no curated rule — data-integrity check".
 3. **Python-only math.** All calculations run through Python scripts in
    `.claude/skills/*/scripts/` or the return-engine modules in `engine/`.
@@ -80,6 +80,15 @@ Engine (computed return):
 `/tax-cheatsheet` may be used alongside either path for line-by-line
 explanations. Only Form 1040 currently has a PDF map. Filing itself is always
 a human step (Rule 6).
+
+### Workpapers and Decision Log
+- Build the return per form and per property with scripts first; compare any
+  tax-software entry line by line against those workpapers.
+- Re-run a script check after each unit entered (each property, each form).
+- Keep a dated decision log of every judgment call in `analysis/` (gitignored,
+  no PII) so later sessions do not re-litigate settled questions.
+- Have the extraction and audit scripts reviewed independently before relying
+  on them. See `docs/LESSONS-2025-FILING.md`.
 
 ### Session Handoffs
 - Every conversation should start by identifying which skill/context the user is in
